@@ -1,0 +1,13 @@
+# secrets
+.env
+*.env
+.env.*
+
+# build output
+out/
+cache/
+
+# forge script logs
+broadcast/
+
+.DS_Store
